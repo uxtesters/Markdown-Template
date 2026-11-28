@@ -37,7 +37,7 @@ _You **can** combine them_
 
 ## Images
 
-![This is an alt text.](./Picture%20M.svg "This is a sample image.")
+![This is an alt text.](./github.svg "This is a sample image.")
 
 ## Links
 
